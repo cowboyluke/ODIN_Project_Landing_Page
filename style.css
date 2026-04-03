@@ -1,0 +1,230 @@
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+    height: 80px;
+    background-color: #1F2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+margin: 0px 20px;
+color: white;
+font-weight: 900;
+}
+
+.links {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    gap: 10px;
+    margin: 0px 20px;
+}
+
+.links a {
+    text-decoration: none;
+    color: lightgray;
+}
+
+.section1 {
+    height: 720px;
+    background-color: #1F2937;
+    display: flex;
+    flex:auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.content1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 70%;
+    min-width: 600px;
+    max-height: 250px;
+    gap: 8px;
+}
+
+.left-side1 {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex: 0 1 auto;
+}
+
+.left-side1 h1 {
+    margin: 0;
+}
+
+.left-side1 p {
+    margin: 0;
+}
+
+.left-side1 button {
+    color: white;
+    background-color: blue;
+    border-radius: 5px;
+    box-shadow: none;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer; /* This ensures the mouse turns into a hand */
+}
+
+.right-side1 {
+
+}
+
+.section2 {
+    height: 800px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.titleholder2 {
+font-weight: 900;
+color: black;
+margin-top: 100px;
+text-align: center;
+font-size: x-large;
+}
+
+.spacer2 {
+    flex: 1;
+}
+
+.content2 {
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+gap: 40px;
+}
+
+.combined21, .combined22, .combined23, .combined24 {
+    width: 150px;
+}
+
+.combined21, .combined22, .combined23, .combined24 p {
+    text-align: center;
+    color: grey;
+}
+
+
+.image2 {
+    border-radius: 5px;
+    border-color: blue;
+    border-width: 2px;
+    border-style: solid;
+}
+
+.section3 {
+    height: 800px;
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.content3 {
+    display: flex;
+    width: 70%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.quoteText {
+font-style: italic;
+color: grey;
+font-size: xx-large;
+}
+
+.bottom3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.quoteAttribution {
+    font-weight: bold;
+    flex-grow: 0;
+    margin-right: 20px;
+}
+
+.section4 {
+    height: 720px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content4 {
+display: flex;
+justify-content: center;
+align-items: center;
+width: 60%;
+}
+
+.blueBox {
+ border-radius: 5px;
+ width: 100%;
+ background-color: blue;
+ display: flex;
+ justify-content: space-around;
+ align-items: center;
+}
+
+.blueBoxText {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+justify-content: center;
+gap: 8px;
+color: white;
+}
+
+.blueBoxText h1 {
+margin: 0;
+margin-top: 16px;
+}
+
+.blueBoxText p {
+margin: 0;
+margin-bottom: 16px;
+}
+
+.blueBox button {
+border-radius: 5px;
+background-color: blue;
+border-style: solid;
+border-width: 2px;
+border-color: white;
+color: white;
+box-shadow: none;
+width
+}
+
+.footer {
+    height: 80px;
+    background-color: #1F2937;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contentFooter {
+color: white;
+}
